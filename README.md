@@ -13,7 +13,6 @@ Me chamo Gabriella Morais da Silva, tenho 18 anos e sou natural do Rio de Janeir
     />
   </a>
 </p>
-        />
     </a>
     <a href="https://github.com/gabimtech?tab=followers">
         <img 
